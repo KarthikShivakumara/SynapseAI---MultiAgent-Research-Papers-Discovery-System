@@ -67,8 +67,3 @@ SynapseAI is designed for researchers, entrepreneurs, and visionaries who need d
 
 ---
 
-### 📩 Contact & Support
-Developed by [Karthik Shivakumara](https://github.com/KarthikShivakumara)
-
-[![Follow on GitHub](https://img.shields.io/github/followers/KarthikShivakumara?label=Follow&style=social)](https://github.com/KarthikShivakumara)
-# SynapseAI---MultiAgent-Research-Papers-Discovery-System
